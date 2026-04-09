@@ -1,0 +1,11 @@
+All Rights Reserved
+Copyright (c) 2026 Yirang Jung. All rights reserved.
+
+This repository and all associated files, including but not limited to source code,
+design assets, images, documentation, and generated materials, are proprietary.
+
+No permission is granted to use, copy, modify, merge, publish, distribute,
+sublicense, sell, or create derivative works from this project, in whole or in part,
+without prior written permission from the copyright holder.
+
+For permission requests, contact the copyright holder directly.

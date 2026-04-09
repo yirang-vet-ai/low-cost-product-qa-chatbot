@@ -1,0 +1,9 @@
+Project: Low-Cost Product Q&A Chatbot
+Author: Yirang Jung
+Copyright (c) 2026 Yirang Jung. All rights reserved.
+
+This project was created as a portfolio prototype demonstrating a low-cost,
+easy-to-apply product Q&A chatbot using Python, Streamlit, and the OpenAI API.
+
+Third-party trademarks, names, and product brands remain the property of their
+respective owners.
